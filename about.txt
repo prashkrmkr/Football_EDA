@@ -1,0 +1,16 @@
+q1 - which team scored the most goals
+q2 - does home advantage actually matter
+q3 - which player has the best goal contribution per 90 minutes
+q4 - how does possession correlate with winning
+q5 - height correlation with headers, overall rating, potential, balance, agility etc.
+q6 - which position has the most correlation with a certain skill
+q7 - preferred foot correlation with overall rating
+q8 - age vs peak performance
+q9 - which league has highest quality player on avg.
+q10 - Value for Money: Most Underrated Players Find players with high overall rating but low market value
+
+
+
+
+
+q11 - 1x bet winnings(home,away),draws odds
